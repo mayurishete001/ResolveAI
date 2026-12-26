@@ -1,0 +1,37 @@
+# ResolveAI - Project Dependencies
+
+# Backend
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+
+# Machine Learning & NLP
+torch
+transformers
+sentence-transformers
+scikit-learn
+numpy
+pandas
+spacy
+nltk
+
+# Vector Database
+faiss-cpu
+
+# Local LLM Integration
+requests
+
+# Data Processing & Visualization
+matplotlib
+seaborn
+joblib
+
+# Dashboard
+streamlit
+
+# Utilities
+python-dotenv
+tqdm
+python -m uvicorn backend.main:app --reload
+streamlit run dashboard/app.py

@@ -1,0 +1,6 @@
+Query,Expected Intent,Response Time (seconds),Response Generated
+I need help getting a refund,get_refund,56.84,True
+I forgot my account password,recover_password,20.54,True
+Where is my order?,track_order,8.82,True
+I want to cancel my subscription,cancel_subscription,8.88,True
+How can I update my email address?,edit_email,13.62,True

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+
+# Environment secrets
+.env
+.env.*
+
+# Database
+*.db
+*.sqlite3
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+# Large datasets - download separately
+data/raw/*.csv
+data/processed/customer_support_processed.csv
+
+# Local database
+data/conversation_history.db
